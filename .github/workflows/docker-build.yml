@@ -36,5 +36,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/devops-demo:latest
-            ghcr.io/${{ github.repository_owner }}/devops-demo:${{ github.sha }}
+            gghcr.io/nikhilsingh2k21/devops-demo:latest
+            ghcr.io/nikhilsingh2k21/devops-demo:${{ github.sha }}
